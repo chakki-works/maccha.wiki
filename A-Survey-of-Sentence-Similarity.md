@@ -9,3 +9,7 @@
 [Quora](https://www.quora.com/What-is-the-state-of-the-art-in-calculating-similarity-between-sentences)によるとこの2つが有望そう。ただし、TF-KLDの方は評価が一つのデータセットでしか行われていない。
 
 State-of-the-artな結果については [aclweb](https://aclweb.org/aclwiki/index.php?title=Paraphrase_Identification_(State_of_the_art)) に一覧で表示されているので参考にする。
+
+# SemEval-2016 Task 1
+# Word Mover's Distance
+# TF-KLD
