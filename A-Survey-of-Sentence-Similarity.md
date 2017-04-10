@@ -11,10 +11,15 @@
 State-of-the-artな結果については [aclweb](https://aclweb.org/aclwiki/index.php?title=Paraphrase_Identification_(State_of_the_art)) に一覧で表示されているので参考にする。
 
 # SemEval-2016 Task 1
-タスクの概要
-データセットの作成基準
-評価手法
-評価結果。どの手法が優れていたのか？
+SemEvalのTask1は英語の文間の類似度を求めるタスクを扱っている。具体的なドメインとしては4つある。
+* Plagiarism Detection(盗作検知)
+* Post-Edited Machine Translation
+* Question-Answering(質問応答)
+* News Article Headlines(記事のヘッダ)
+
+学習用データセットには6段階のラベルが付いており、0は全く類似していない、5が完全に同じ内容としている。
+評価データセットはクラウドソーシングを使って作っている。
+評価は人間が付与したラベルとの間でピアソンの相関係数を使って行われている。
 
 # Word Mover's Distance
 # TF-KLD
