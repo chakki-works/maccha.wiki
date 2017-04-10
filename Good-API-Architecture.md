@@ -19,6 +19,7 @@
   * 件数を絞れるようにすべし(`/dogs?limit=25&offset=50`)。なお、この際全件数などの情報を含めた方が良い。
   * 追加、変更時は変更後のオブジェクトを返す(別途GETを打たなくてよいようにする)
   * 関連データを取れる手段を提供する(再度APIを叩かなくてよいようにする)。
+  * リソースでなく機能の場合(翻訳する、など)は動詞を利用し、名詞で表現するリソースと明確に区別する(`/convert?from=EUR&to=CNY&amount=100`など)
 
 * Error Handling
   * HTTP status codesを使う(基本は、正常(200)・クライアント側の異常(400)・サーバー側の異常(500)の3種。認証は401)
@@ -27,7 +28,7 @@
 
 * Root: `api.chakki.com/maccha/v0.1` (.comか?という話はあるが)
 * API
-  * path: `/similarity`
+  * path: `/compare`
   * method: `POST`
   * request parameter: `{"source":"hogehoge", "target":"hugahuga"}`
   * response: `{"similarity": 0.4}`
