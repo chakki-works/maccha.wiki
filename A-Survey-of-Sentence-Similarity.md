@@ -22,4 +22,7 @@ SemEvalのTask1は英語の文間の類似度を求めるタスクを扱って�
 評価は人間が付与したラベルとの間でピアソンの相関係数を使って行われている。
 
 # Word Mover's Distance
+以下でわかりやすく解説してくれている
+* http://yubessy.hatenablog.com/entry/2017/01/10/122737
+
 # TF-KLD
