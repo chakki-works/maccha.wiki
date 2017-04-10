@@ -1,6 +1,6 @@
 文間類似度はSemEvalのTask1で行われている。
 まず全体像をつかむために以下の論文を読む。
-[SemEval-2016 Task 1: Semantic Textual Similarity, Monolingual and Cross-Lingual Evaluation](https://aclweb.org/anthology/S/S16/S16-1081.pdf)
+* [SemEval-2016 Task 1: Semantic Textual Similarity, Monolingual and Cross-Lingual Evaluation](https://aclweb.org/anthology/S/S16/S16-1081.pdf)
 
 具体的な手法については以下の論文を調査してみる。
 * [Word Mover's Distance](http://mkusner.github.io/publications/WMD.pdf)
