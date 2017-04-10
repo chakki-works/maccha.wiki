@@ -23,6 +23,23 @@
 * Error Handling
   * HTTP status codesを使う(基本は、正常(200)・クライアント側の異常(400)・サーバー側の異常(500)の3種。認証は401)
 
+## Proposal
+
+* Root: `api.chakki.com/maccha/v0.1` (.comか?という話はあるが)
+* API
+  * path: `/similarity`
+  * method: `POST`
+  * request parameter: `{"source":"hogehoge", "target":"hugahuga"}`
+  * response: `{"similarity": 0.4}`
+
+Discussion
+
+* 複数POSTへの対応
+  * 1:N -> ある一文と、その他大勢の文のsimilarityを比較する
+  * N pairs -> [A, B], [C, D]といった多くのペアの一括判定を可能にする
+  * JSON parseの結果で分けるという手もある(配列か単数かで・・・)。
+
+
 ## References
 
 Sites
