@@ -7,3 +7,5 @@
 * [TF-KLD](http://www.cc.gatech.edu/~jeisenst/papers/ji-emnlp-2013.pdf)
 
 [Quora](https://www.quora.com/What-is-the-state-of-the-art-in-calculating-similarity-between-sentences)によるとこの2つが有望そう。ただし、TF-KLDの方は評価が一つのデータセットでしか行われていない。
+
+State-of-the-artな結果については [aclweb](https://aclweb.org/aclwiki/index.php?title=Paraphrase_Identification_(State_of_the_art))をみるとよくわかる
