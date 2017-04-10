@@ -11,5 +11,10 @@
 State-of-the-artな結果については [aclweb](https://aclweb.org/aclwiki/index.php?title=Paraphrase_Identification_(State_of_the_art)) に一覧で表示されているので参考にする。
 
 # SemEval-2016 Task 1
+タスクの概要
+データセットの作成基準
+評価手法
+評価結果。どの手法が優れていたのか？
+
 # Word Mover's Distance
 # TF-KLD
