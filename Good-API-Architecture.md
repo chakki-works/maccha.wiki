@@ -7,7 +7,6 @@
 * JSONでの受け取り/返しが基本
 * Attribute名はCamelCaseにする(JavaScriptがCamelCaseなので、それに合わせる。 `myObject.createdAt`など)
 * 認証はOAuth 2.0
-* 
 
 **Architecture**
 
