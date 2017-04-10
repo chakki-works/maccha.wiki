@@ -31,6 +31,10 @@
   * method: `POST`
   * request parameter: `{"source":"hogehoge", "target":"hugahuga"}`
   * response: `{"similarity": 0.4}`
+* Error
+  * `200`: return response
+  * `400`: `{"type": "MissingParameter", "message":"source text is missing."}` (例外のクラス=type、メッセージ=message)
+  * `500`: `{"type": "ParseError", "message":"can not parse the sentence"}`
 
 Discussion
 
