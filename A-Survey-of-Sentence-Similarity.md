@@ -25,4 +25,7 @@ SemEvalのTask1は英語の文間の類似度を求めるタスクを扱って�
 以下でわかりやすく解説してくれている
 * http://yubessy.hatenablog.com/entry/2017/01/10/122737
 
+Python実装
+* http://vene.ro/blog/word-movers-distance-in-python.html
+
 # TF-KLD
