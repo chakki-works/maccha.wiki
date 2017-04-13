@@ -6,7 +6,9 @@ Baas(Backend as a Service)
 # Amazon API Gateway
 
 * 呼び出し
+
 ** AWSアプリや外部サービスを呼び出せる
+
 * OAuth　
 ** AWS Lambdaと連携し、Lambda内で実装することにより利用可能
 * 料金呼
