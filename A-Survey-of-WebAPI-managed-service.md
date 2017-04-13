@@ -1,8 +1,10 @@
-#　キーワード
+# キーワード
+
 API管理サービス
 Baas(Backend as a Service)
 
-#Amazon API Gateway
+# Amazon API Gateway
+
 * 呼び出し
 ** AWSアプリや外部サービスを呼び出せる
 * OAuth　
