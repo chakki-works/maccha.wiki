@@ -12,7 +12,8 @@ Baas(Backend as a Service)
 * 料金呼
 ** 呼び出し回数（3.5USD/milion call）+ データ転送量（0.09 USD/GB）
 
-#Mashape
+# Mashape
+
 * 呼び出し
 ** 外部サービスの登録が可能
 *OAuth
@@ -22,7 +23,8 @@ Baas(Backend as a Service)
 *　備考
 **サービスの実体はAWSやHerokuなど,よそで用意する必要あり。
 
-#Google
+# Google
+
 ＊　呼び出し
 ** GCP上のアプリのみ呼び出し可能
 *OAuth
@@ -38,7 +40,8 @@ Baas(Backend as a Service)
 * 料金
 ** 呼び出し回数（3USD/milion call）200万回を超過したところから課金
 
-#Apigee Edge
+# Apigee Edge
+
 ＊　呼び出し
 ** GCP上のアプリのみ呼び出し可能
 *OAuth
